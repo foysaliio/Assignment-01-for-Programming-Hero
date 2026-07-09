@@ -40,7 +40,7 @@ ul {
   transition: 0.3s ease-in;
 }
 .nav-link li a:hover {
-    color: #000000;
+  color: #000000;
 }
 .register-btn {
   background-color: #1d4ed8;
@@ -72,25 +72,28 @@ ul {
   display: flex;
   flex-direction: column;
   align-items: center;
-  h2 {
-    font-size: 3.5rem;
-    color: #ffffff;
-    margin-bottom: 1rem;
-  }
-  p {
-    font-size: 1rem;
-    color: hsla(0, 0%, 100%, 0.685);
-    max-width: 600px;
-    margin-bottom: 3rem;
-  }
-  a {
-    background-color: #1d4ed8;
-    color: #ffffff;
-    font-size: 1.3rem;
-    padding: 12px 40px;
-    border-radius: 7px;
-    margin-top: 15rem;
-  }
+}
+
+.hero-content h2 {
+  font-size: 3.5rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1rem;
+  color: hsla(0, 0%, 100%, 0.685);
+  max-width: 600px;
+  margin-bottom: 3rem;
+}
+
+.hero-content a {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-size: 1.3rem;
+  padding: 12px 40px;
+  border-radius: 7px;
+  margin-top: 15rem;
 }
 /*============ Hero Part end =============*/
 
@@ -114,39 +117,156 @@ ul {
   border: 1px solid hsla(0, 0%, 0%, 0.11);
   border-radius: 10px;
   transition: 0.3s ease-in;
+}
 
-  img {
-    width: 100%;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-  }
+.content-items img {
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
 
-  .designation {
-    color: #2563EB;
-    font-weight: bold;
-    font-size: 12px;
-    margin-top: 15px;
-    margin-bottom: 5px;
-  }
-  .name {
-    color: #0D1B2A;
-    font-size: 20px;
-    font-weight: bold;
-    margin-bottom: 5px;
-  }
-  .about {
-    color: #575757;
-    font-size: 14px;
-    margin-bottom: 20px;
-  }
+.designation {
+  color: #2563eb;
+  font-weight: bold;
+  font-size: 12px;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+.name {
+  color: #0d1b2a;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.about {
+  color: #575757;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
 
-  .designation, .name, .about {
-    margin-left: 20px;
-  }
+.designation,
+.name,
+.about {
+  margin-left: 20px;
 }
 
 .content-items:hover {
-    border: 1px solid hsla(0, 0%, 0%, 0.733);
-    cursor: pointer;
+  border: 1px solid hsla(0, 0%, 0%, 0.733);
+  cursor: pointer;
 }
 /*============ Speakers part end =============*/
+
+/*============ Pricing part start =============*/
+#pricing {
+  margin-bottom: 50px;
+}
+
+.pricing-heading {
+  font-size: 2rem;
+  text-align: center;
+  padding-top: 40px;
+}
+.pricing-sub-heading {
+  font-size: 12px;
+  color: #575757;
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 40px;
+}
+
+.pricing-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+}
+.cart {
+  border: 1px solid #0000001c;
+  padding: 25px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.standard-cart-bg {
+    background-color: #ffffff;
+}
+.pro-cart-bg {
+    background-color: #0D1B2A;
+}
+.team-cart-bg {
+    background-color: #E5E7EB;
+}
+
+.cart-head {
+  padding: 10px 0 20px 0;
+}
+
+.service {
+  text-transform: uppercase;
+  font-size: 16px;
+  color: #888888;
+}
+.price {
+  font-size: 40px;
+  font-weight: bold;
+  color: #0d1b2a;
+  margin: 5px 0;
+}
+.user {
+  font-size: 14px;
+  color: #888888;
+}
+
+hr {
+  height: 1px;
+  background-color: #0000001c;
+  border: none;
+}
+
+.cart-body ul {
+  list-style: disc;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+}
+
+.cart-body ul li {
+  font-size: 13px;
+}
+.cart-body ul li::marker {
+  color: #2563eb;
+}
+
+.cart-btn {
+  text-align: center;
+  display: block;
+  padding: 7px;
+  border-radius: 7px;
+}
+.standard {
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  font-size: 14px;
+}
+.pro {
+  color: #ffffff;
+  background-color: #2563eb;
+  border: 1px solid #2563eb;
+  font-size: 14px;
+}
+.team {
+  color: #0d1b2a;
+  border: 1px solid #0d1b2a;
+  font-size: 14px;
+}
+
+/* .pro-cart-bg {
+  background-color: #0d1b2a;
+}
+
+.team-cart-bg {
+  background-color: #f8f9fb;
+} */
+/*============ Pricing part end =============*/
