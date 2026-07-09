@@ -49,7 +49,7 @@ ul {
 
 /*================================================================== Main Section Part ==================================================================*/
 
-/*============ Hero Part start=============*/
+/*============ Hero Part start =============*/
 #hero {
   background:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
@@ -62,6 +62,7 @@ ul {
   justify-content: center;
   align-items: center;
   text-align: center;
+  margin-bottom: 10px;
 }
 .hero-content {
   display: flex;
@@ -87,4 +88,55 @@ ul {
     margin-top: 15rem;
   }
 }
-/*============ Hero Part end=============*/
+/*============ Hero Part end =============*/
+
+/*============ Speakers part start =============*/
+#speakers {
+  margin-bottom: 50px;
+}
+
+.speakers-heading {
+  font-size: 2.5rem;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.speakers-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+.content-items {
+  border: 1px solid hsla(0, 0%, 0%, 0.11);
+  border-radius: 10px;
+
+  img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  .designation {
+    color: #2563EB;
+    font-weight: bold;
+    font-size: 12px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+  }
+  .name {
+    color: #0D1B2A;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  .about {
+    color: #575757;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .designation, .name, .about {
+    margin-left: 20px;
+  }
+}
+/*============ Speakers part end =============*/
