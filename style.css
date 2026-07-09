@@ -37,6 +37,10 @@ ul {
 .nav-link li a {
   color: #575757;
   font-size: 1rem;
+  transition: 0.3s ease-in;
+}
+.nav-link li a:hover {
+    color: #000000;
 }
 .register-btn {
   background-color: #1d4ed8;
@@ -109,6 +113,7 @@ ul {
 .content-items {
   border: 1px solid hsla(0, 0%, 0%, 0.11);
   border-radius: 10px;
+  transition: 0.3s ease-in;
 
   img {
     width: 100%;
@@ -138,5 +143,10 @@ ul {
   .designation, .name, .about {
     margin-left: 20px;
   }
+}
+
+.content-items:hover {
+    border: 1px solid hsla(0, 0%, 0%, 0.733);
+    cursor: pointer;
 }
 /*============ Speakers part end =============*/
