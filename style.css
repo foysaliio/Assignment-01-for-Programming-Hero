@@ -48,6 +48,12 @@ ul {
   padding: 10px 30px;
   border-radius: 7px;
   font-weight: bold;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.register-btn:hover {
+  background: #2c41c4;
 }
 /*============ Navbar part end ============*/
 
@@ -56,7 +62,7 @@ ul {
 /*============ Hero Part start =============*/
 #hero {
   background:
-    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
     url("./assets/banner.jpg");
   height: 80vh;
   background-repeat: no-repeat;
@@ -94,7 +100,14 @@ ul {
   padding: 12px 40px;
   border-radius: 7px;
   margin-top: 15rem;
+  cursor: pointer;
+  transition: 0.15s ease;
 }
+
+.hero-content a:hover {
+  background: #2c41c4;
+}
+
 /*============ Hero Part end =============*/
 
 /*============ Speakers part start =============*/
@@ -161,16 +174,18 @@ ul {
   margin-bottom: 50px;
 }
 
+.pricing-header {
+  text-align: center;
+}
+
 .pricing-heading {
   font-size: 2rem;
-  text-align: center;
   padding-top: 40px;
 }
-.pricing-sub-heading {
+.pricing-description {
   font-size: 12px;
   color: #575757;
-  text-align: center;
-  padding-top: 5px;
+  padding-top: 10px;
   padding-bottom: 40px;
 }
 
@@ -189,13 +204,13 @@ ul {
 }
 
 .standard-cart-bg {
-    background-color: #ffffff;
+  background-color: #ffffff;
 }
 .pro-cart-bg {
-    background-color: #0D1B2A;
+  background-color: #0d1b2a;
 }
 .team-cart-bg {
-    background-color: #E5E7EB;
+  background-color: #e5e7eb;
 }
 
 .cart-head {
@@ -262,11 +277,103 @@ hr {
   font-size: 14px;
 }
 
-/* .pro-cart-bg {
-  background-color: #0d1b2a;
+/*============ Pricing part end =============*/
+
+/*============ Hackathon Challenge Section Start =============*/
+#hackathon {
+  margin-bottom: 50px;
 }
 
-.team-cart-bg {
-  background-color: #f8f9fb;
-} */
-/*============ Pricing part end =============*/
+.hackathon-header {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto 56px;
+}
+
+.hackathon-heading {
+  font-size: 2rem;
+  padding-top: 40px;
+}
+
+.hackathon-description {
+  font-size: 12px;
+  color: #575757;
+  padding-top: 10px;
+  line-height: 1.6;
+}
+
+.hackathon-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.feature-card {
+  flex: 1 1 230px;
+  max-width: 260px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 32px 24px;
+  text-align: left;
+  transition:
+    0.15s ease-in,
+    0.15s ease-out;
+  cursor: pointer;
+}
+
+.icon-box {
+  height: 40px;
+  width: 40px;
+  border-radius: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsla(231, 78%, 56%, 0.096);;
+  margin-bottom: 20px;
+}
+
+.icon-box i {
+  color: #3752e6;
+}
+
+.feature-card:hover {
+  border-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.feature-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.feature-copy {
+  color: #575757;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.hackathon-cta {
+  display: flex;
+  justify-content: center;
+}
+
+.hackathon-button {
+  font-size: 1.3rem;
+  color: #ffffff;
+  background-color: #1d4ed8;
+  border: none;
+  border-radius: 7px;
+  padding: 12px 40px;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.hackathon-button:hover {
+  background: #2c41c4;
+}
+/*============ Hackathon Challenge Section end =============*/

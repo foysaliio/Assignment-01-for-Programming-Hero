@@ -15,6 +15,14 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
   <body>
     <!-- Header part start -->
@@ -93,10 +101,12 @@
       <!-- Pricing part start -->
       <section id="pricing">
         <div class="container">
-          <h2 class="pricing-heading">Secure Your Spot</h2>
-          <p class="pricing-sub-heading">
-            Early-bird pricing ends August 15, 2026.
-          </p>
+          <div class="pricing-header">
+            <h2 class="pricing-heading">Secure Your Spot</h2>
+            <p class="pricing-description">
+              Early-bird pricing ends August 15, 2026.
+            </p>
+          </div>
           <div class="pricing-content">
             <div class="cart standard-cart-bg">
               <div class="cart-head">
@@ -122,11 +132,19 @@
               <div class="cart-head">
                 <p class="service" style="color: #93c5fd">pro</p>
                 <p class="price" style="color: #fff">$749</p>
-                <p class="user" style="color: #fff">per person</p>
+                <p class="user" style="color: hsla(0, 0%, 100%, 0.8)">
+                  per person
+                </p>
               </div>
-              <hr style="border: none; height: 1px; background-color: #fff" />
+              <hr
+                style="
+                  border: none;
+                  height: 1px;
+                  background-color: hsla(0, 0%, 100%, 0.8);
+                "
+              />
               <div class="cart-body">
-                <ul style="color: #fff">
+                <ul style="color: hsla(0, 0%, 100%, 0.8)">
                   <li>Access to all 3 conference days</li>
                   <li>Unlimited workshop access</li>
                   <li>Speaker meet & greet</li>
@@ -161,6 +179,73 @@
         </div>
       </section>
       <!-- Pricing part end -->
+
+      <!-- Hackathon Challenge Section Start -->
+      <section id="hackathon">
+        <div class="container">
+          <div class="hackathon-header">
+            <h2 class="hackathon-heading">Hackathon Challenge</h2>
+            <p class="hackathon-description">
+              Cap off DevConf with a 24-hour build sprint. Form a team, pick a
+              track, and ship something real — with mentors, prizes, and the
+              whole conference cheering you on.
+            </p>
+          </div>
+
+          <div class="hackathon-features">
+            <div class="feature-card">
+              <div class="icon-box">
+                <i class="fa-regular fa-clock"></i>
+              </div>
+              <h3 class="feature-title">24 Hours</h3>
+              <p class="feature-copy">
+                One clock, zero breaks. Build, break, and rebuild until demo
+                time.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="icon-box">
+                <i class="fa-solid fa-user-group"></i>
+              </div>
+              <h3 class="feature-title">Teams of 2–4</h3>
+              <p class="feature-copy">
+                Bring your crew or find one at kickoff. Every team needs a mix
+                of skills.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="icon-box">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <h3 class="feature-title">$25,000 Prize Pool</h3>
+              <p class="feature-copy">
+                Cash prizes across five tracks, plus cloud credits and hardware
+                for finalists.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <div class="icon-box">
+                <i class="fa-solid fa-industry"></i>
+              </div>
+              <h3 class="feature-title">Industry Mentors</h3>
+              <p class="feature-copy">
+                Engineers from Anthropic, DeepMind, and Vercel circulate all
+                night to help.
+              </p>
+            </div>
+          </div>
+
+          <div class="hackathon-cta">
+            <button class="hackathon-button" type="button">
+              Register Your Team
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Hackathon Challenge Section End -->
     </main>
     <!-- Main part end -->
   </body>
