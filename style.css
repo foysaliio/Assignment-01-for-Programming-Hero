@@ -64,7 +64,7 @@ ul {
   background:
     linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
     url("./assets/banner.jpg");
-  height: 80vh;
+  min-height: 80vh;
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -195,7 +195,7 @@ ul {
   display: flex;
   justify-content: space-around;
 }
-.cart {
+.card {
   border: 1px solid #0000001c;
   padding: 25px;
   border-radius: 10px;
@@ -203,17 +203,17 @@ ul {
   flex-direction: column;
 }
 
-.standard-cart-bg {
+.standard-card-bg {
   background-color: #ffffff;
 }
-.pro-cart-bg {
+.pro-card-bg {
   background-color: #0d1b2a;
 }
-.team-cart-bg {
+.team-card-bg {
   background-color: #e5e7eb;
 }
 
-.cart-head {
+.card-head {
   padding: 10px 0 20px 0;
 }
 
@@ -239,7 +239,7 @@ hr {
   border: none;
 }
 
-.cart-body ul {
+.card-body ul {
   list-style: disc;
   display: flex;
   flex-direction: column;
@@ -247,14 +247,14 @@ hr {
   padding: 15px;
 }
 
-.cart-body ul li {
+.card-body ul li {
   font-size: 13px;
 }
-.cart-body ul li::marker {
+.card-body ul li::marker {
   color: #2563eb;
 }
 
-.cart-btn {
+.card-btn {
   text-align: center;
   display: block;
   padding: 7px;
@@ -410,10 +410,10 @@ hr {
 }
 
 .social-link:hover {
-    color: #1d4ed8;
-    border-color: #1d4ed8;
-    background: #ffffff;
-  }
+  color: #1d4ed8;
+  border-color: #1d4ed8;
+  background: #ffffff;
+}
 
 .footer-hr {
   border: none;
